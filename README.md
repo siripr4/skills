@@ -17,6 +17,18 @@ confidence levels), companion flow diagrams, and an actionable `OPEN-QUESTIONS.m
 Code is treated as ground truth; external docs (Confluence, wikis) are hypotheses to verify
 against it. Nothing is written into the repo being studied.
 
+### [`rsmdt-codebase-exploration`](./rsmdt-codebase-exploration)
+
+Explore an unfamiliar repo and turn it into a **hands-on onboarding guide a beginner can act
+on**. Beyond mapping structure, it produces a runnable getting-started doc: step-by-step setup
+and run instructions for *every* entry point (honest about what can't run locally), a
+key-dependency table that cites the actual code using each library, naming/file conventions
+captured as a table (flagging which are *enforced* vs. mere house style), and a CI/CD
+walkthrough of exactly what happens on a PR and on merge to `main`.
+
+The finished guide is written to a Markdown file **outside** the repo being studied, so it
+never pollutes `git status` or gets committed by accident.
+
 ## Installing a skill
 
 **Option A — from source:** copy the skill folder into your personal skills directory:
