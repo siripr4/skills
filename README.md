@@ -17,7 +17,7 @@ confidence levels), companion flow diagrams, and an actionable `OPEN-QUESTIONS.m
 Code is treated as ground truth; external docs (Confluence, wikis) are hypotheses to verify
 against it. Nothing is written into the repo being studied.
 
-### [`rsmdt-codebase-exploration`](./rsmdt-codebase-exploration)
+### [`codebase-exploration`](./codebase-exploration)
 
 Explore an unfamiliar repo and turn it into a **hands-on onboarding guide a beginner can act
 on**. Beyond mapping structure, it produces a runnable getting-started doc: step-by-step setup
